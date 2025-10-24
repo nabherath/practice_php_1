@@ -14,7 +14,11 @@
     echo "Hello " . $fName . " " . $lName;
     echo "</br>";
     echo "Your favourite fruit is: " . $fruit;
+<<<<<<< HEAD
     echo "I Like ". $fruit;
+=======
+    echo "Hello! World";
+>>>>>>> data-handler
 }
 
 ?>
