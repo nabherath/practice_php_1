@@ -27,6 +27,8 @@
             <button type="submit" name="submit">Submit</button>
 
             <button type="reset">CLear</button>
+
+            <button type="submit">save</button>
         </form>
     </main>
     
