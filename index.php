@@ -8,7 +8,7 @@
 <body>
 
     <main>
-        <form action="" method="post">
+        <form action="datahandler.php" method="post">
             <label for="firstname" class="label">First Name</label>
             <input type="text" name="firstname" class="input" placeholder="First Name">
 

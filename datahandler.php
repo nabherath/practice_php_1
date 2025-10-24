@@ -14,6 +14,7 @@
     echo "Hello " . $fName . " " . $lName;
     echo "</br>";
     echo "Your favourite fruit is: " . $fruit;
+    echo "I Like ". $fruit;
 }
 
 ?>
